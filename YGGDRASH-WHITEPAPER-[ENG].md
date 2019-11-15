@@ -74,10 +74,7 @@ As such, regulatory uncertainty about blockchain technology has caused entrepren
 
 Gartner, a research firm in the IT field, created a ‘Hype Cycle’ (Figure 1) and divided it into five stages from the emergence of new technology to the universal use of the technology, and visually express expectations for each stage.
 
-
-![](https://lh6.googleusercontent.com/5R609iZjWR0F18U5lrPBjAi34uT9EK18853FEBHtW_jjFC8EI-GSaV_LBNb44KV6MAEFSN7TwI2WZOin2NuD6h9BLhJwjKSj1bckDe0pbx-JObGCt4oTdgq09W1Y7IFg1il8fXgW)
-
-<Figure 1>
+![Figure 1](https://user-images.githubusercontent.com/41780742/68928176-cf3fa900-07cc-11ea-86d1-c7ccc03153a7.png)
 
 Currently, blockchain is entering the third stage of 'Trough of Disillusionment'. Only those firms that have brought consumer satisfaction can enter the stabilization phase. Therefore, blockchain projects inevitably need to implement a service that satisfies consumers, and only such a project can be a leader in the blockchain industry.
 
@@ -149,9 +146,7 @@ In the case of BTC Relay, Bitcoin's Simplified Payment Verification(SPV) node is
 
 YGGDRASH INTERCHAIN has a validator to verify the results of external transactions from external platforms, to close the asset transactions. At this time, not only it is free from the need for the identical hash function type, it is possible to close the transaction without using a third blockchain. These are the necessary elements to implement an ideal interchain because assets can be freely exchanged, and this can even be extended as a means of delivering data. The figure below shows the transaction process between YEED and ETH.
 
-![](https://lh6.googleusercontent.com/-qKeplSxwpR4pjrawSRUw1Kk0gBWMHlLdqZRmJKpaUDpR47Nl_shm-jRiZ3z4uF0Wc1Z2NGk0HAjbLcL5gLL91bosakcCWjslz-YZvt7z2qSoCAeI6YuJ2pMLpgWqoRLW0C6m8ol)
-
-<Figure 2>
+![Figure 2](https://user-images.githubusercontent.com/41780742/68928191-d797e400-07cc-11ea-9955-e23eeeae8841.png)
 
 As shown in <Figure 2>, Alice wants to exchange her YEED with ETH. To do this, Alice creates a smart contract, puts her YEED as a deposit, and Bob checks Alice's smart contract. After the validator completes the validation, both tokens are exchanged.
 
@@ -161,9 +156,7 @@ As shown in <Figure 2>, Alice wants to exchange her YEED with ETH. To do this, A
 
 In this version of White Paper, we would like to introduce the new name for YGGDRASH INTERCHAIN, RATATOSKR.
 
-![](https://lh5.googleusercontent.com/cE9pwQdUcooVEzdeQ9ejE5EFyZU29h8dnKoeUfeFYyWCR-Y097qY35L5iS8rhPGNPZ3iUGtn1QGmC5JCGiydrcYZsQfoCngbJ-JrVeZcfAMl_RInfpx4G1iorzAfG5CY8XSXm9mr)
-
-<Figure 3>
+![Figure 3](https://user-images.githubusercontent.com/41780742/68928192-d8307a80-07cc-11ea-8133-af15ae5640de.png)
 
 RATATOSKR (Ancient Nordic) is a squirrel that lives on the stems of the world tree, Yggdrasil. This squirrel is a messenger of the Yggdrasil passing messages between worlds. This is in accord with the nature of YGGDRASH INTERCHAIN, which helps communication between various blockchains. YGGDRASH RATATOSKR will connect various lonely-island-like blockchain projects and will let them share assets and data, creating new value and innovation.
 
@@ -189,17 +182,11 @@ Competitive incentive structures are effective when malicious representatives em
 
 There are two components in YGGDRASH governance: ODIN, a masternode, and VALKYRIE, a YEED holder.
 
-![](https://lh5.googleusercontent.com/R2lwgjIyg486JeMuwN7AaivIfxpcEShsCAaqIIiVMtP0Pf2nUqxhAcujx-gXGwPrRIEd3Fv-7og2E7R330BdgzDDdzFEZQPVLWMRqCLwDePntdT0T45X4C4UcEEYpYZAx3Be5PDK)
-
-![](https://lh6.googleusercontent.com/R_ANJ7qDH8MOcfJ9r9IUR9VIw5Iqh5Q7OtM8XdRFdi212IbqNnpw_XeEX7zIrb4Ii-tmcHsXBSz5L88BAXFd7rJtdIADfKZKR4OcwYkqRKlF--li5M8ZOl8Al7bJ9MlA4boJBpoA)
-
-<Figure 4>
+![Figure 4](https://user-images.githubusercontent.com/41780742/68928193-d8307a80-07cc-11ea-95d2-e499a91afac2.png)
 
 VALKYRIE can vote for multiple ODIN candidates on YGGDRASH. The candidates that receive the most votes become ODIN. It is ODIN’s responsibility to act with the best interests of YGGDRASH in mind. ODIN and VALKYRIE can make suggestions that can maintain YGGDRASH healthy and decentralized. A vote will be done by ODINs and the weight of the vote VALKYRIE cast in the election is directly proportional to the amount of YEED that is staked. In order to get a high weight of the vote, ODINs have to build trust while being responsible within the YGGDRASH platform.
 
-![](https://lh6.googleusercontent.com/udAp7vHkmb3QUMIWI6NMoYQyCVTEgaESzTwjJlCaEYpbk3KEzFXgRhcHiRJ9vH3hcd_LsMLVMljTPoMvyKrH9MnpZ3uph9EgfPnAmTsvX2npaIF9rzXR3_49LwoAASGXwsT1hIZO)
-
-<Figure 5>
+![Figure 5](https://user-images.githubusercontent.com/41780742/68928194-d8307a80-07cc-11ea-8937-d5adb2bc7b76.png)
 
 ***
 
@@ -217,7 +204,7 @@ Transaction fees will occur when transactions are processed within the YGGDRASH 
 
 In order to maintain a stable network, to promote activities, and to secure the blockchain, STEM CHAIN incentivizes VALKYRIE and ODIN. Rewards and reputation scores will increase through every appropriate behavior, network referral, and participation in YGGDRASH. In the case of malicious behaviors by ODIN, the one that act inappropriately can be punished and voted out.
 
-ODINs will stake YEED to show their commitment to the YGGDRASH network. The secured ODINs’ YEED can only be taken out from the stakings when they have completely performed their duty diligently. Misbehavior by the ODINs will cause part of their staked YEED to be burnt or rewarded to the other YGGDRASH network participants.
+ODINs will stake YEED to show their commitment to the YGGDRASH network. The secured ODINs’ YEED can only be taken out from the staked when they have completely performed their duty diligently. Misbehavior by the ODINs will cause part of their staked YEED to be burnt or rewarded to the other YGGDRASH network participants.
 
 ## Staking
 
@@ -293,17 +280,13 @@ Decentralized Identity(DID) is a new technology that allows individuals to have 
 
 Traditionally, companies and government organizations keep and manage their data in centralized environments. However, these are prone to losing information of numerous people when their centralized data control system was hacked. Some companies went so far as to utilize private information without consent. In stark contrast, DID provides individuals with full control over their data and the information will be guarded safely by being encrypted in blockchain. For instance, DID only allows access to personal data through the user's key and personal information will be delivered directly to companies who have requested it to the user.
 
-![](https://lh6.googleusercontent.com/TFYp8kLWwk8iljXgWr8fWWxoYxj_03ZxuCk7c07oASbachMNtMt1kcKYw8THm6vyIne4XJ6TEJtzEcbjdoW3AnPNzh0OagKhPkg9MNYWBUi6VKent5_Z7Y6qmWd7Tek-JfXlbCpB)
-
-<Figure 6>
+![Figure 6](https://user-images.githubusercontent.com/41780742/68928195-d8307a80-07cc-11ea-8d3b-5aa5bb8b4e85.png)
 
 DID can be used in the public and private BRANCH CHAINs in YGGDRASH as well as in blockchains like Bitcoin and Ethereum. It also can widely be used in many industries such as in public, financial, and general sectors.
 
 ### Private BRANCH CHAIN for Industries that Require High Security
 
-![](https://lh6.googleusercontent.com/d3DGa9Eh4ZtYeVWrStF_wnrUYtkPpHkFSL284Xoy8F5tZiDCjzUc8A4UG-4mtm4fgImfvauj69GwsiDMOfyrD9OeNqTN7-HMlQ8fEmmcMvNmap0LuhbC7ZSbURnz0vk4hqq2CZcR)
-
-<Figure 7>
+![Figure 7](https://user-images.githubusercontent.com/41780742/68928196-d8c91100-07cc-11ea-9a37-ca8c1a9144fc.png)
 
 Starting from the early 2000s, malwares targeting specific countries or societal organizations arose. From 2010, malwares that caused more damage than simple service errors, directly attacked key institutions like nuclear power plants, airports, finance sectors, electricity plants, and hospitals. YGGDRASH Private BRANCH CHAIN would have prevented these kinds of attacks. Through the distributed data in each node, and its connection through the blockchain network, the data is continuously checked and compared so that fabrication of data through viruses become extremely difficult. Utilizing this mechanism will allow social network services to be managed more securely.
 
@@ -319,9 +302,7 @@ For example, information that must be shared with all parties such as customs, b
 
 On top of that, RATATOSKR, YGGDRASH INTERCHAIN solution, can be utilized to share necessary assets and data. Hence, Hybrid BRANCH CHAIN is appropriate in industries where complex interests are intertwined.
 
-![](https://lh4.googleusercontent.com/m5KMWyrMA9y0tDQ4IGZ1aNiCPtbWxSFXJuHqeF8AthuHFcKiKI9m7S3jPwRTIOzhXfFlAHhZ5aRozY4biwe0xeKwFM4yQ12Y4RJC9IiUDDnBs9_i4zBDTJ8fTGfkZZBaVW06I2Kd)
-
-<Figure 8>
+![Figure 8](https://user-images.githubusercontent.com/41780742/68928197-d8c91100-07cc-11ea-9935-929800edbdf3.png)
 
 ## YGGDRASH Inter-DeFi
 
@@ -335,27 +316,17 @@ Let us imagine the future that DeFi will bring: the bank's deposits would be con
 
 Gartner has announced that ‘Intelligent’, ‘Digital’ and ‘Mesh’ are included in <Gartner's Top 10 Strategic Technology Trends for 2018>. Among them, YGGDRASH focuses on the Digital and Mesh, which are the core functions of the blockchain.
 
-![](https://lh5.googleusercontent.com/_BU5FLBaACaZeAtg_BtkxZtm_ysAP1lSU7joxUk1twvO-75iNGLVtrnRnO4cZUv4FiioZ82gslyUmap-D-vMSfFYIpXkcYMsUtd-d8CkGTsIdROi4MtwcU_7e_X64k7xY7HrHo_v)
-
-<Figure 9>
+![Figure 9](https://user-images.githubusercontent.com/41780742/68928198-d8c91100-07cc-11ea-9479-4238655a6d0e.png)
 
 Digital is blending the virtual and real worlds to create an immersive digitally. In the report, Gartner predicts that, in 2022, industries can reduce the cost for maintenance, service, supplies by approximately a trillion dollars. In blockchain industry, ‘asset tokenization’, ‘stable coin’ can be the example of the Digital.
 
-![](https://lh5.googleusercontent.com/QALNm-tlY_99KTMOuhhO73TV00TKYLcY3dKmNMcTIEesDnTDFSKFmbm15v7MTgv_iMpBH0J58HuXi_sup_koejuoZBuqeuZN7TckARdjUQmpxaAFiBHhi5nu32WdgSCtRXcq5vqq)
-
-![](https://lh5.googleusercontent.com/Bf0fyv3ei13qD07YUACF5qPW-MnSw8rEctIzqTwhjVU5OvO1CjAO-Wuq0N-fzAt1BrGhRqa0WXsIphq91PCaF-ZPUwB6IGlGecknISnZiQLzcesxojM5KWo5jUeS8TEyq5smreFG)
-
-![](https://lh3.googleusercontent.com/QDGjGEkkIa6tnEdTAtBfnZ_wdMrkhkeQkvHSZBPWYkbg2--iJtRcZicAXihcrOyNaBhnNbKpbXgzHRdqGSeHyFFa0L0CbtMNzNmixMcbtYaaGLe23B8AcGDa2bZRNhZRon6sdHRS)
-
-<Figure 10>
+![Figure 10](https://user-images.githubusercontent.com/41780742/68928199-d961a780-07cc-11ea-8048-ab7cf27f6d65.png)
 
 Along with the Digital, YGGDRASH focuses on Mesh. Gartner describes Mesh as a concept that can solve complex connectivity. YGGDRASH reinterpreted these concepts and defined YGGDRASH Inter-DeFi as 'connecting digital financial assets and data from different blockchain platforms and connecting them on-chain.’ YGGDRASH will provide a blockchain Mesh environment where different services can integrate without changing their core logic.
 
 Below is an example of YGGDRASH Inter-DeFi staking service.
 
-![](https://lh5.googleusercontent.com/UuCP7v1nCyXZp37uSVTUmF3t8DVbiIoy-EMRe-BRf0QP57TbFjlzdx7VkhCfNervXJ8eUvnaFE-WEeu4ywY-G1eHwiD7-EDOB3qwlRCs-magM0WuXf8YEz5_nsoWUT4l9auplxTd)
-
-<Figure 11>
+![Figure 11](https://user-images.githubusercontent.com/41780742/68928200-d961a780-07cc-11ea-8388-9e975916d06d.png)
 
 In the <Figure 11>, Alice deposits her cryptocurrency in order to look for a service provider who suggest her the best investment conditions. She intends to put 70 percent of her assets at low risk and 30 percent of them at high. The terms and deposits are recorded and transferred to a smart contract.
 
