@@ -46,13 +46,13 @@
 # Introduction
 
 ## YGGDRASH
-YGGDRASH is ‘the next generation multi-dimensional blockchain platform’ aiming to connect all real world assets and other blockchains. Every service regardless of its orientation can be implemented on YGGDRASH keeping its governance and consensus algorithm.
+YGGDRASH[<sup>1</sup>](#1) is ‘the next generation multi-dimensional blockchain platform’ aiming to connect all real world assets and other blockchains. Every service regardless of its orientation can be implemented on YGGDRASH keeping its governance and consensus algorithm.
 
-**‘AWS(Amazon Web Service)’ for Blockchain**
+**‘AWS(Amazon Web Service)[<sup>2</sup>](#2)’ for Blockchain**
 
 This is the easiest way to describe YGGDRASH in a nutshell. AWS makes it easy for service providers to use virtual cloud servers anytime, anywhere. YGGDRASH also provides a flexible and sustainable blockchain environment to meet the service needs of service providers in the blockchain market.
 
-**STEM CHAIN & BRANCH CHAIN**
+**STEM CHAIN & BRANCH CHAIN[<sup>3</sup>](#3)**
 
 In YGGDRASH, a DApp is an independent blockchain untethered from the platform. Each DApp is a BRANCH CHAIN, and can keep its governance and consensus algorithm, and still be connected to many other DApps within YGGDRASH at the same time through STEM CHAIN.
 
@@ -66,15 +66,16 @@ Technologically, implementing blockchains in many industries has been facing fru
 
 There are industries that can create synergy by introducing blockchain technology, such as payment services. Applying blockchain technology to payment services can reduce the middle step to improve profit structure and benefit service users. Nevertheless, if we look at the current state of the blockchain market, developers spend more time solving the business and institutional problems arising from applying the blockchain than experiencing the technical utility of the blockchain
 
-In June 2019, the Financial Action Task Force (FATF) announced its obligations for virtual asset service providers (VASPs), including cryptocurrency exchanges. Therefore, cryptocurrency exchanges should have the identity information of the parties that trade assets. In other words, anonymity, which is one of the main features of blockchain, is no longer guaranteed.
+In June 2019, the Financial Action Task Force (FATF) announced its obligations for virtual asset service providers (VASPs), including cryptocurrency exchanges[<sup>4</sup>](#4). Therefore, cryptocurrency exchanges should have the identity information of the parties that trade assets. In other words, anonymity, which is one of the main features of blockchain, is no longer guaranteed.
 
-According to the EU's General Data Protection Regulation (GDPR) which took effect in May 2018, the use of public blockchains for business is no longer viable under both domestic and international legal regulations governing the protection of personal information. The Internal Revenue Service (IRS) of the United States of America also announced that ‘all cryptocurrency users must disclose their transactions and pay taxes accordingly.’
+According to the EU's General Data Protection Regulation (GDPR) which took effect in May 2018, the use of public blockchains for business is no longer viable under both domestic and international legal regulations governing the protection of personal information. The Internal Revenue Service (IRS) of the United States of America also announced that ‘all cryptocurrency users must disclose their transactions and pay taxes accordingly[<sup>5</sup>](#5).’
 
 As such, regulatory uncertainty about blockchain technology has caused entrepreneurs to hesitate the adoption of blockchain and has given instability to those who already implemented and developed it.
 
-Gartner, a research firm in the IT field, created a ‘Hype Cycle’ (Figure 1) and divided it into five stages from the emergence of new technology to the universal use of the technology, and visually express expectations for each stage.
+Gartner, a research firm in the IT field, created a ‘Hype Cycle[<sup>6</sup>](#6)’ (Figure 1) and divided it into five stages from the emergence of new technology to the universal use of the technology, and visually express expectations for each stage.
 
 ![Figure 1](https://user-images.githubusercontent.com/41780742/68928176-cf3fa900-07cc-11ea-86d1-c7ccc03153a7.png)
+*<Figure 1>*  
 
 Currently, blockchain is entering the third stage of 'Trough of Disillusionment'. Only those firms that have brought consumer satisfaction can enter the stabilization phase. Therefore, blockchain projects inevitably need to implement a service that satisfies consumers, and only such a project can be a leader in the blockchain industry.
 
@@ -147,7 +148,8 @@ In the case of BTC Relay, Bitcoin's Simplified Payment Verification(SPV) node is
 YGGDRASH INTERCHAIN has a validator to verify the results of external transactions from external platforms, to close the asset transactions. At this time, not only it is free from the need for the identical hash function type, it is possible to close the transaction without using a third blockchain. These are the necessary elements to implement an ideal interchain because assets can be freely exchanged, and this can even be extended as a means of delivering data. The figure below shows the transaction process between YEED and ETH.
 
 ![Figure 2](https://user-images.githubusercontent.com/41780742/68928191-d797e400-07cc-11ea-9955-e23eeeae8841.png)
-
+*<Figure 2>*
+  
 As shown in <Figure 2>, Alice wants to exchange her YEED with ETH. To do this, Alice creates a smart contract, puts her YEED as a deposit, and Bob checks Alice's smart contract. After the validator completes the validation, both tokens are exchanged.
 
 *Example) [Implementation of YGGDRASH INTERCHAIN (YEED <-> ETH)](https://github.com/yggdrash/yggdrash/blob/develop/contracts/yeed/src/main/java/io/yggdrash/contract/yeed/YeedContract.java)*
@@ -157,6 +159,7 @@ As shown in <Figure 2>, Alice wants to exchange her YEED with ETH. To do this, A
 In this version of White Paper, we would like to introduce the new name for YGGDRASH INTERCHAIN, RATATOSKR.
 
 ![Figure 3](https://user-images.githubusercontent.com/41780742/68928192-d8307a80-07cc-11ea-8133-af15ae5640de.png)
+*<Figure 3>*  
 
 RATATOSKR (Ancient Nordic) is a squirrel that lives on the stems of the world tree, Yggdrasil. This squirrel is a messenger of the Yggdrasil passing messages between worlds. This is in accord with the nature of YGGDRASH INTERCHAIN, which helps communication between various blockchains. YGGDRASH RATATOSKR will connect various lonely-island-like blockchain projects and will let them share assets and data, creating new value and innovation.
 
@@ -164,7 +167,7 @@ RATATOSKR (Ancient Nordic) is a squirrel that lives on the stems of the world tr
 
 ### NORNS
 
-In Norse mythology, the Norns are goddess of the destiny of gods and men, and they live near the well close to the root of Yggdrasil. The consensus protocol of YGGDRASH is also named ‘NORNS’, and this protocol is derived from the combination of practical Byzantine Fault Tolerance(PBFT) and Delegated Proof of Stake (DPoS). As the YGGDRASH network grows, DPoS part of the NORNS will be replaced with the Delegated Proof of Authority (DPoA) which selects the validators based on the ‘reputation’ of network participants.
+In Norse mythology, the Norns are goddess of the destiny of gods and men, and they live near the well close to the root of Yggdrasil. The consensus protocol of YGGDRASH is also named ‘NORNS’, and this protocol is derived from the combination of practical Byzantine Fault Tolerance(PBFT) and Delegated Proof of Stake (DPoS). As the YGGDRASH network grows, DPoS part of the NORNS will be replaced with the Delegated Proof of Authority[<sup>7</sup>](#7) (DPoA) which selects the validators based on the ‘reputation’ of network participants.
 
 ### Masternode
 
@@ -174,7 +177,7 @@ The consensus of YGGDRASH ecosystem is made by the masternode. The consensus pro
 
 Delegated Proof of Stake will be used to validate transactions on the STEM CHAIN, the main public blockchain of YGGDRASH since it brings many advantages to the network.
 
-Firstly, DPoS regards positive in terms of speed and reliability. These can be attractive features for DApps which participate in the network in the early stage. According to the <Architectures and Frameworks for Developing and Applying Blockchain Technology, 2019>, DPoS is evaluated as follows: it is deemed to be a very reliable and efficient consensus algorithm. This is because the mechanism of DPoS features a relatively small number of nodes and therefore the processing of the transaction is quicker. Secondly, it provides real-time security as YGGDRASH users do not need to worry about the dishonest delegates as malicious delegates could be voted out easily. Thirdly, DPoS consumes significantly less energy and power than Proof of Work (PoW), as DPoS do not require as much utilization of computational resources that are involved in PoW. Lastly, DPoS offers a better distribution of rewards as the voters would theoretically vote for delegates who reward them the best.
+Firstly, DPoS regards positive in terms of speed and reliability. These can be attractive features for DApps which participate in the network in the early stage. According to the <Architectures and Frameworks for Developing and Applying Blockchain Technology, 2019>[<sup>8</sup>](#8), DPoS is evaluated as follows: it is deemed to be a very reliable and efficient consensus algorithm. This is because the mechanism of DPoS features a relatively small number of nodes and therefore the processing of the transaction is quicker[<sup>9</sup>](#9). Secondly, it provides real-time security as YGGDRASH users do not need to worry about the dishonest delegates as malicious delegates could be voted out easily. Thirdly, DPoS consumes significantly less energy and power than Proof of Work (PoW), as DPoS do not require as much utilization of computational resources that are involved in PoW. Lastly, DPoS offers a better distribution of rewards as the voters would theoretically vote for delegates who reward them the best.
 
 Competitive incentive structures are effective when malicious representatives emerge. If a representative acts with malicious intent, the voters who vote for that representative are directly affected. The right to vote is the power of staking, and malicious representatives will adversely affect the ecosystem and lower the value of cryptocurrencies. As such, voters will choose the most trusted and reliable representatives to increase the value of cryptocurrencies.
 
@@ -183,10 +186,12 @@ Competitive incentive structures are effective when malicious representatives em
 There are two components in YGGDRASH governance: ODIN, a masternode, and VALKYRIE, a YEED holder.
 
 ![Figure 4](https://user-images.githubusercontent.com/41780742/68928193-d8307a80-07cc-11ea-95d2-e499a91afac2.png)
+*<Figure 4>*  
 
 VALKYRIE can vote for multiple ODIN candidates on YGGDRASH. The candidates that receive the most votes become ODIN. It is ODIN’s responsibility to act with the best interests of YGGDRASH in mind. ODIN and VALKYRIE can make suggestions that can maintain YGGDRASH healthy and decentralized. A vote will be done by ODINs and the weight of the vote VALKYRIE cast in the election is directly proportional to the amount of YEED that is staked. In order to get a high weight of the vote, ODINs have to build trust while being responsible within the YGGDRASH platform.
 
 ![Figure 5](https://user-images.githubusercontent.com/41780742/68928194-d8307a80-07cc-11ea-8937-d5adb2bc7b76.png)
+*<Figure 5>*  
 
 ***
 
@@ -281,12 +286,14 @@ Decentralized Identity(DID) is a new technology that allows individuals to have 
 Traditionally, companies and government organizations keep and manage their data in centralized environments. However, these are prone to losing information of numerous people when their centralized data control system was hacked. Some companies went so far as to utilize private information without consent. In stark contrast, DID provides individuals with full control over their data and the information will be guarded safely by being encrypted in blockchain. For instance, DID only allows access to personal data through the user's key and personal information will be delivered directly to companies who have requested it to the user.
 
 ![Figure 6](https://user-images.githubusercontent.com/41780742/68928195-d8307a80-07cc-11ea-8d3b-5aa5bb8b4e85.png)
+*<Figure 6>*  
 
 DID can be used in the public and private BRANCH CHAINs in YGGDRASH as well as in blockchains like Bitcoin and Ethereum. It also can widely be used in many industries such as in public, financial, and general sectors.
 
 ### Private BRANCH CHAIN for Industries that Require High Security
 
 ![Figure 7](https://user-images.githubusercontent.com/41780742/68928196-d8c91100-07cc-11ea-9a37-ca8c1a9144fc.png)
+*<Figure 7>*  
 
 Starting from the early 2000s, malwares targeting specific countries or societal organizations arose. From 2010, malwares that caused more damage than simple service errors, directly attacked key institutions like nuclear power plants, airports, finance sectors, electricity plants, and hospitals. YGGDRASH Private BRANCH CHAIN would have prevented these kinds of attacks. Through the distributed data in each node, and its connection through the blockchain network, the data is continuously checked and compared so that fabrication of data through viruses become extremely difficult. Utilizing this mechanism will allow social network services to be managed more securely.
 
@@ -303,6 +310,7 @@ For example, information that must be shared with all parties such as customs, b
 On top of that, RATATOSKR, YGGDRASH INTERCHAIN solution, can be utilized to share necessary assets and data. Hence, Hybrid BRANCH CHAIN is appropriate in industries where complex interests are intertwined.
 
 ![Figure 8](https://user-images.githubusercontent.com/41780742/68928197-d8c91100-07cc-11ea-9935-929800edbdf3.png)
+*<Figure 8>*  
 
 ## YGGDRASH Inter-DeFi
 
@@ -314,20 +322,23 @@ Let us imagine the future that DeFi will bring: the bank's deposits would be con
 
 **YGGDRASH Inter-DeFi**
 
-Gartner has announced that ‘Intelligent’, ‘Digital’ and ‘Mesh’ are included in <Gartner's Top 10 Strategic Technology Trends for 2018>. Among them, YGGDRASH focuses on the Digital and Mesh, which are the core functions of the blockchain.
+Gartner has announced that ‘Intelligent’, ‘Digital’ and ‘Mesh’ are included in <Gartner's Top 10 Strategic Technology Trends for 2018>[<sup>10</sup>](#10). Among them, YGGDRASH focuses on the Digital and Mesh, which are the core functions of the blockchain.
 
 ![Figure 9](https://user-images.githubusercontent.com/41780742/68928198-d8c91100-07cc-11ea-9479-4238655a6d0e.png)
+*<Figure 9>*  
 
 Digital is blending the virtual and real worlds to create an immersive digitally. In the report, Gartner predicts that, in 2022, industries can reduce the cost for maintenance, service, supplies by approximately a trillion dollars. In blockchain industry, ‘asset tokenization’, ‘stable coin’ can be the example of the Digital.
 
 ![Figure 10](https://user-images.githubusercontent.com/41780742/68928199-d961a780-07cc-11ea-8048-ab7cf27f6d65.png)
+*<Figure 10>*  
 
 Along with the Digital, YGGDRASH focuses on Mesh. Gartner describes Mesh as a concept that can solve complex connectivity. YGGDRASH reinterpreted these concepts and defined YGGDRASH Inter-DeFi as 'connecting digital financial assets and data from different blockchain platforms and connecting them on-chain.’ YGGDRASH will provide a blockchain Mesh environment where different services can integrate without changing their core logic.
 
 Below is an example of YGGDRASH Inter-DeFi staking service.
 
 ![Figure 11](https://user-images.githubusercontent.com/41780742/68928200-d961a780-07cc-11ea-8388-9e975916d06d.png)
-
+*<Figure 11>*
+  
 In the <Figure 11>, Alice deposits her cryptocurrency in order to look for a service provider who suggest her the best investment conditions. She intends to put 70 percent of her assets at low risk and 30 percent of them at high. The terms and deposits are recorded and transferred to a smart contract.
 
 >**Request for the deposit service**
@@ -352,4 +363,27 @@ Lastly, YGGDRASH will provide great benefits to ODIN and VALKYRIE to appreciate 
 
 YGGDRASH dreams of an ideal world: a transparent world where everything is interconnected and lies and corruption become obsolete. In that world, YGGDRASH and everyone who shares a common vision will finally be able to accept differences and enjoy the true freedom.
 
-<The End>
+-The End-
+
+***
+
+###### 1
+*‘YGGDRASH’ is a compound word of ‘Yggdrasil’ and ‘Hash’. Yggdrasil is the mythical world tree from the Norse mythology connecting the worlds of God, man, the underworld, and more.* 
+###### 2
+*Amazon Web Services (AWS) is a subsidiary of Amazon.com that provides on-demand cloud computing platforms to individuals, companies and governments, on a paid subscription basis.(
+###### 3
+*STEM CHAIN is the main chain of YGGDRASH which contains the addresses of all BRANCH CHAINs and links them all. A BRANCH CHAIN is a DApp and a blockchain at the same time.*
+###### 4
+*[Public Statement on Virtual Assets and Related Providers, 21/06/2019](http://www.fatf-gafi.org/publications/fatfrecommendations/documents/public-statement-virtual-assets.html)*
+###### 5
+*[The IRS Just Issued Its First Cryptocurrency Tax Guidance in 5 Years](https://www.coindesk.com/the-irs-just-issued-its-first-cryptocurrency-tax-guidance-in-5-years)*
+###### 6
+*[Top Trends in the Gartner Hype Cycle for Emerging Technologies, 2017](https://www.gartner.com/smarterwithgartner/top-trends-in-the-gartner-hype-cycle-for-emerging-technologies-2017/)*
+###### 7
+*DPoA is a reputation-based consensus algorithm, where the nodes of the YGGDRASH network is decided by the reputation scores.*
+###### 8
+*Shi, Nansi. Architectures and Frameworks for Developing and Applying Blockchain Technology. IGI Global, 2019.*
+###### 9
+*Zheng, Z., Xie, S., Dai, H., Chen, X., and Wang, H. (2017). ―An Overview of Blockchain Technology:Architecture, Consensus, and Future Trends‖ In: IEEE 6th International Congress on Big Data 2017. P.557-657.*
+###### 10
+*Gartner's Top 10 Strategic Technology Trends for 2018, 2017 Gartner*
