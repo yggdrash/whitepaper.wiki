@@ -21,7 +21,7 @@
 
 [ﾠ3.1 YEED](#yeed)<br>
 [ﾠ3.2 Transaction Fee](#transaction-fee)<br>
-[ﾠ3.3 Incentive and Penalty](#incentive-and-penality)<br>
+[ﾠ3.3 Incentive and Penalty](#incentive-and-penalty)<br>
 [ﾠ3.4 Staking](#staking)<br>
 [ﾠ3.5 Mint and Distribution](#mint-and-distribution)<br>
 
