@@ -370,7 +370,7 @@ YGGDRASH dreams of an ideal world: a transparent world where everything is inter
 ###### 1
 *‘YGGDRASH’ is a compound word of ‘Yggdrasil’ and ‘Hash’. Yggdrasil is the mythical world tree from the Norse mythology connecting the worlds of God, man, the underworld, and more.* 
 ###### 2
-*Amazon Web Services (AWS) is a subsidiary of Amazon.com that provides on-demand cloud computing platforms to individuals, companies and governments, on a paid subscription basis.(
+*Amazon Web Services (AWS) is a subsidiary of Amazon.com that provides on-demand cloud computing platforms to individuals, companies and governments, on a paid subscription basis.*
 ###### 3
 *STEM CHAIN is the main chain of YGGDRASH which contains the addresses of all BRANCH CHAINs and links them all. A BRANCH CHAIN is a DApp and a blockchain at the same time.*
 ###### 4
