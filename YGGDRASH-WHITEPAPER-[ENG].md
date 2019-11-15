@@ -46,7 +46,7 @@
 # Introduction
 
 ## YGGDRASH
-YGGDRASH[^1] is ‘the next generation multi-dimensional blockchain platform’ aiming to connect all real world assets and other blockchains. Every service regardless of its orientation can be implemented on YGGDRASH keeping its governance and consensus algorithm.
+YGGDRASH is ‘the next generation multi-dimensional blockchain platform’ aiming to connect all real world assets and other blockchains. Every service regardless of its orientation can be implemented on YGGDRASH keeping its governance and consensus algorithm.
 
 **‘AWS(Amazon Web Service)’ for Blockchain**
 
@@ -73,6 +73,7 @@ According to the EU's General Data Protection Regulation (GDPR) which took effec
 As such, regulatory uncertainty about blockchain technology has caused entrepreneurs to hesitate the adoption of blockchain and has given instability to those who already implemented and developed it.
 
 Gartner, a research firm in the IT field, created a ‘Hype Cycle’ (Figure 1) and divided it into five stages from the emergence of new technology to the universal use of the technology, and visually express expectations for each stage.
+
 
 ![](https://lh6.googleusercontent.com/5R609iZjWR0F18U5lrPBjAi34uT9EK18853FEBHtW_jjFC8EI-GSaV_LBNb44KV6MAEFSN7TwI2WZOin2NuD6h9BLhJwjKSj1bckDe0pbx-JObGCt4oTdgq09W1Y7IFg1il8fXgW)
 
@@ -381,6 +382,3 @@ Lastly, YGGDRASH will provide great benefits to ODIN and VALKYRIE to appreciate 
 YGGDRASH dreams of an ideal world: a transparent world where everything is interconnected and lies and corruption become obsolete. In that world, YGGDRASH and everyone who shares a common vision will finally be able to accept differences and enjoy the true freedom.
 
 <The End>
-
-# Reference
-[^1]: Footnote content goes here [↩](#a1)
