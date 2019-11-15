@@ -4,7 +4,7 @@
 
 [ﾠ1.1 YGGDRASH](#yggdrash)<br>
 [ﾠ1.2 Problems in the Current Blockchain Market](#problems-in-the-current-blockchain-market)<br>
-[ﾠ1.3 Interchain, The Inevitable Choice](#interchain,-the-inevitable-choice)<br>
+[ﾠ1.3 Interchain - The Inevitable Choice](#interchain---the-inevitable-choice)<br>
 
 **[2. Technology](#technology)**
 
@@ -21,7 +21,7 @@
 
 [ﾠ3.1 YEED](#yeed)<br>
 [ﾠ3.2 Transaction Fee](#transaction-fee)<br>
-[ﾠ3.3 Incentive & Penalty](#incentive-&-penality)<br>
+[ﾠ3.3 Incentive and Penalty](#incentive-and-penality)<br>
 [ﾠ3.4 Staking](#staking)<br>
 [ﾠ3.5 Mint and Distribution](#mint-and-distribution)<br>
 
@@ -78,7 +78,7 @@ Gartner, a research firm in the IT field, created a ‘Hype Cycle’ (Figure 1) 
 
 Currently, blockchain is entering the third stage of 'Trough of Disillusionment'. Only those firms that have brought consumer satisfaction can enter the stabilization phase. Therefore, blockchain projects inevitably need to implement a service that satisfies consumers, and only such a project can be a leader in the blockchain industry.
 
-## Interchain, The Inevitable Choice
+## Interchain - The Inevitable Choice
 
 **Understanding Different Types of Blockchain Technology and Discussing Applications to Businesses**
 
@@ -200,7 +200,7 @@ YEED is the key currency of the YGGDRASH ecosystem. YEED is the means of trading
 
 Transaction fees will occur when transactions are processed within the YGGDRASH ecosystem. Those fees will be partially shared with the masternode, and YEED used as transaction fees will be burnt.
 
-## Incentive & Penalty
+## Incentive and Penalty
 
 In order to maintain a stable network, to promote activities, and to secure the blockchain, STEM CHAIN incentivizes VALKYRIE and ODIN. Rewards and reputation scores will increase through every appropriate behavior, network referral, and participation in YGGDRASH. In the case of malicious behaviors by ODIN, the one that act inappropriately can be punished and voted out.
 
